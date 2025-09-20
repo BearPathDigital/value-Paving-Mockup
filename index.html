@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Value Paving Pretoria</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('http://static.photos/construction/1200x630/123') no-repeat center center/cover;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .brand-logo {
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: all 0.3s ease;
+        }
+        .brand-logo:hover {
+            filter: grayscale(0);
+            opacity: 1;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold text-gray-800 heading-font">Value Paving</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-blue-600 font-medium">About Us</a>
+                    <a href="services.html" class="text-gray-700 hover:text-blue-600 font-medium">Services</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-blue-600 font-medium">Gallery</a>
+                    <a href="video.html" class="text-gray-700 hover:text-blue-600 font-medium">Video</a>
+                    <a href="faqs.html" class="text-gray-700 hover:text-blue-600 font-medium">FAQs</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-blue-600 font-medium">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-blue-600">
+                        <i data-feather="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Home</a>
+                <a href="#" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">About Us</a>
+                <a href="services.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Services</a>
+                <a href="gallery.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Gallery</a>
+                <a href="video.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Video</a>
+                <a href="faqs.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">FAQs</a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg h-screen flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white heading-font mb-6" data-aos="fade-up">Premium Paving Solutions</h1>
+            <p class="text-xl text-gray-200 mb-10 max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="200">18 years of experience delivering quality paving services across Pretoria, Midrand and surrounding areas</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4" data-aos="fade-up" data-aos-delay="400">
+                <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300">View Our Work</a>
+                <a href="#" class="bg-transparent border-2 border-white text-white hover:bg-white hover:text-gray-900 font-bold py-3 px-8 rounded-lg transition duration-300">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center mb-16">
+                <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">About Us</h2>
+                <h3 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl heading-font">
+                    Trusted Paving Experts Since 1991
+                </h3>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    With nearly three decades of experience, we deliver quality paving solutions for residential and commercial properties.
+                </p>
+            </div>
+
+            <div class="mt-10">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <p class="text-lg text-gray-600 mb-6">
+                            Value Paving was established in 1991 and has grown to become a leading paving service provider in Pretoria and surrounding areas. Our team of experienced professionals is equipped to handle projects of all sizes.
+                        </p>
+                        <p class="text-lg text-gray-600 mb-6">
+                            We pride ourselves on staying current with industry trends and innovations, ensuring our clients receive the best possible service and materials for their paving needs.
+                        </p>
+                        <div class="mt-8">
+                            <a href="#" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-blue-600 hover:bg-blue-700">
+                                Learn More About Us
+                                <i data-feather="arrow-right" class="ml-2 -mr-1 h-5 w-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="http://static.photos/construction/640x360/1" alt="Paving work" class="rounded-lg shadow-lg" data-aos="fade-left">
+                        <img src="http://static.photos/construction/640x360/2" alt="Driveway paving" class="rounded-lg shadow-lg mt-8" data-aos="fade-left" data-aos-delay="200">
+                        <img src="http://static.photos/construction/640x360/3" alt="Commercial paving" class="rounded-lg shadow-lg" data-aos="fade-left" data-aos-delay="400">
+                        <img src="http://static.photos/construction/640x360/4" alt="Residential paving" class="rounded-lg shadow-lg mt-8" data-aos="fade-left" data-aos-delay="600">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">Our Services</h2>
+                <h3 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl heading-font">
+                    Quality Paving Solutions
+                </h3>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    We offer a comprehensive range of paving services for residential and commercial properties.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden service-card transition duration-500 ease-in-out" data-aos="fade-up">
+                    <img src="http://static.photos/construction/640x360/5" alt="Driveway Paving" class="w-full h-56 object-cover">
+                    <div class="p-8">
+                        <div class="text-blue-600 mb-4">
+                            <i data-feather="home" class="h-10 w-10"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">Driveway Paving</h4>
+                        <p class="text-gray-600 mb-4">Expert driveway installation and repair using premium materials for long-lasting results.</p>
+                        <a href="#" class="text-blue-600 font-medium flex items-center">
+                            Learn more
+                            <i data-feather="arrow-right" class="ml-2 h-4 w-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden service-card transition duration-500 ease-in-out" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/construction/640x360/6" alt="Patios and Walkways" class="w-full h-56 object-cover">
+                    <div class="p-8">
+                        <div class="text-blue-600 mb-4">
+                            <i data-feather="grid" class="h-10 w-10"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">Patios & Walkways</h4>
+                        <p class="text-gray-600 mb-4">Beautiful outdoor spaces designed and built to enhance your property's aesthetics.</p>
+                        <a href="#" class="text-blue-600 font-medium flex items-center">
+                            Learn more
+                            <i data-feather="arrow-right" class="ml-2 h-4 w-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden service-card transition duration-500 ease-in-out" data-aos="fade-up" data-aos-delay="400">
+                    <img src="http://static.photos/construction/640x360/7" alt="Commercial Paving" class="w-full h-56 object-cover">
+                    <div class="p-8">
+                        <div class="text-blue-600 mb-4">
+                            <i data-feather="briefcase" class="h-10 w-10"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">Commercial Paving</h4>
+                        <p class="text-gray-600 mb-4">Professional commercial paving solutions for businesses and industrial properties.</p>
+                        <a href="#" class="text-blue-600 font-medium flex items-center">
+                            Learn more
+                            <i data-feather="arrow-right" class="ml-2 h-4 w-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">Authorized Suppliers</h2>
+                <h3 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl heading-font">
+                    Premium Materials & Brands
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-8">
+                <div class="flex justify-center items-center">
+                    <img src="http://static.photos/abstract/320x240/1" alt="Brand 1" class="brand-logo h-16">
+                </div>
+                <div class="flex justify-center items-center">
+                    <img src="http://static.photos/abstract/320x240/2" alt="Brand 2" class="brand-logo h-16">
+                </div>
+                <div class="flex justify-center items-center">
+                    <img src="http://static.photos/abstract/320x240/3" alt="Brand 3" class="brand-logo h-16">
+                </div>
+                <div class="flex justify-center items-center">
+                    <img src="http://static.photos/abstract/320x240/4" alt="Brand 4" class="brand-logo h-16">
+                </div>
+                <div class="flex justify-center items-center">
+                    <img src="http://static.photos/abstract/320x240/5" alt="Brand 5" class="brand-logo h-16">
+                </div>
+                <div class="flex justify-center items-center">
+                    <img src="http://static.photos/abstract/320x240/6" alt="Brand 6" class="brand-logo h-16">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-600 to-indigo-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-extrabold text-white sm:text-4xl heading-font">
+                Ready to Transform Your Property?
+            </h2>
+            <p class="mt-4 text-xl text-blue-100 max-w-3xl mx-auto">
+                Contact us today for a free consultation and quote for your paving project.
+            </p>
+            <div class="mt-10 flex justify-center gap-4">
+                <a href="#" class="bg-white text-blue-600 hover:bg-gray-100 font-bold py-3 px-8 rounded-lg transition duration-300">
+                    Get a Quote
+                </a>
+                <a href="#" class="bg-transparent border-2 border-white text-white hover:bg-white hover:text-blue-600 font-bold py-3 px-8 rounded-lg transition duration-300">
+                    Call Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 heading-font">Value Paving</h3>
+                    <p class="text-gray-400 mb-4">
+                        Premium paving solutions since 1991. Serving Pretoria, Midrand and surrounding areas.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="facebook" class="h-6 w-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="twitter" class="h-6 w-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="instagram" class="h-6 w-6"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Gallery</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Driveway Paving</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Patios & Walkways</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Commercial Paving</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Repairs & Maintenance</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Resurfacing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <i data-feather="map-pin" class="h-5 w-5 mr-2 mt-1"></i>
+                            <span>Rietfontein, Pretoria</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="h-5 w-5 mr-2"></i>
+                            <span>072 498 7854</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="h-5 w-5 mr-2"></i>
+                            <span>083 276 5443</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="h-5 w-5 mr-2"></i>
+                            <span>info@valuepavingpretoria.co.za</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Value Paving. All Rights Reserved.</p>
+                <div class="mt-2">
+                    <a href="#" class="hover:text-white mr-4">Privacy Policy</a>
+                    <a href="#" class="hover:text-white">Terms and Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+        
+        feather.replace();
+        
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
